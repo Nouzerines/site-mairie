@@ -55,4 +55,7 @@ Si vous avez des questions, contactez nous par email : lesaventuriersdujeu23@gma
 
 ### Patrimoine Nouzerines 23
 
-À venir…
+Association de défense du patrimoine de Nouzerines.
+Nous organisons un festival de musique en juin et juillet chaque année.
+
+Contact : pys.josset@orange.fr <i class="fa-brands fa-facebook" aria-hidden="true"></i> [Facebook](https://www.facebook.com/profile.php?id=100064650553675)
