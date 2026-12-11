@@ -27,3 +27,8 @@ Avec 30 ans d'expérience dans le bâtiment, notamment en maçonnerie, PEPS Rén
 - Terrasse, dalle béton, clôture, ouvertures
 - Entretien extérieur : nettoyage de caveaux, façade, terrasse
 - Aménagement intérieur : placo, pose de parquet, pose de fenêtres
+
+{{< notice "info" >}}
+Vous souhaitez entreprendre à Nouzerines ? Des ressources sont disponibles pour créer ou reprendre une entreprise : aides financières, accompagnement, dispositifs adaptés selon votre situation…
+👉 Accéder aux aides à la création d’entreprise : https://www.planetecrea.com
+{{< /notice >}}
